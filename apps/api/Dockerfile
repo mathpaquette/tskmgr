@@ -1,4 +1,4 @@
-FROM node:lts-alpine as build
+FROM node:24-alpine as build
 WORKDIR /build
 
 RUN apk add --no-cache python3 make g++
@@ -16,7 +16,7 @@ RUN npm install
 RUN npx nx run api:build:production --verbose
 RUN npm install --omit dev
 
-FROM node:lts-alpine
+FROM node:24-alpine
 WORKDIR /app
 
 COPY --from=build --chown=node:node /build/dist/apps/api ./api

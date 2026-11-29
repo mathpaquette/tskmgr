@@ -1,4 +1,4 @@
-FROM node:lts-alpine as build
+FROM node:24-alpine as build
 WORKDIR /build
 
 RUN apk add --no-cache python3 make g++

@@ -3,8 +3,8 @@
   "version": "0.0.0",
   "license": "MIT",
   "engines": {
-    "node": ">=22.0.0",
-    "npm": ">=10.0.0"
+    "node": "24.22.3",
+    "npm": "11.19.1"
   },
   "scripts": {
     "clean": "sh scripts/clean.sh",

@@ -1,4 +1,4 @@
-FROM node:lts-alpine
+FROM node:24-alpine
 WORKDIR /app
 
 COPY /dist/libs/db ./dist/libs/db
